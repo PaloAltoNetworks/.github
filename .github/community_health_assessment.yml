@@ -53,6 +53,7 @@ checks:
       - pan-os
       - panorama
       - prisma-access
+      - prisma-airs
       - prisma-cloud
       - prisma-cloud-compute-edition
       - prisma-saas
